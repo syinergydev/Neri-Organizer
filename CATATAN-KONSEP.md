@@ -1,23 +1,26 @@
-# Konsep Website Neri Wedding & Event Organizer
+# Konsep Website Neri Wedding & Event Organizer (redesign v2)
 
 Status: KONSEP untuk presentasi. Belum dipublikasikan ke domain resmi.
 
-## Data yang sudah bersumber dari arsip referensi
-- Nama bisnis, PT Neri Jaya Anugrah, berdiri 2010, sertifikasi Hastana Certified Wedding Planner.
+## Cara menjalankan
+Buka index.html di browser. Untuk pratinjau online, unggah seluruh folder ke hosting statis (misalnya Netlify atau GitHub Pages).
+
+## Mengganti warna
+Semua warna berada di blok :root pada assets/site.css (--ivory, --champagne, --espresso, --taupe, --white, --beige).
+
+## Data sumber dari arsip referensi
+- Nama bisnis, PT Neri Jaya Anugrah, berdiri 2010, Hastana Certified Wedding Planner.
 - Email, dua nomor WhatsApp, Instagram, Facebook, TikTok, YouTube, Linktree, Google Maps.
-- Alamat: Perum Sekardangan Indah, Jl. Mangga No. 29, Sidoarjo (dari Linktree). Profil Weddingku menyebut Surabaya, jadi perlu dikonfirmasi.
-- 84 foto portofolio dari 6 acara (sudah dikonversi ke ukuran web).
+- Alamat Sidoarjo dari Linktree. Profil Weddingku menyebut Surabaya, jadi perlu dikonfirmasi.
+- 84 foto portofolio dari 6 acara, seluruhnya dipakai di galeri detail.
 
 ## Perlu diganti atau dikonfirmasi owner
-- Logo: belum ada logo resmi di arsip, sehingga memakai wordmark teks.
-- Nama paket dan layanan: rancangan awal, bukan daftar resmi perusahaan.
-- Harga: sengaja tidak dicantumkan; tampil sebagai ajakan konsultasi.
-- Tim: belum ada nama atau jabatan. Tiga kartu "Anggota tim" siap diisi.
-- Testimoni: belum ada. Bagian "Cerita" memakai dokumentasi acara, bukan ulasan.
-- Izin publikasi foto: foto diambil dari arsip referensi. Pastikan izin dari pasangan atau pemilik sebelum publikasi.
-- Video showcase: belum ada.
+- Logo: belum ada logo resmi, memakai wordmark teks.
+- Nama paket dan layanan: rancangan awal, bukan daftar resmi.
+- Harga: sengaja tidak dicantumkan.
+- Tim: tiga kartu "Anggota tim" menunggu nama, jabatan, dan foto resmi.
+- Testimoni: belum ada. Bagian cerita memakai dokumentasi acara.
+- Video showcase: belum ada video milik Neri. Tombol mengarah ke kanal YouTube, bukan video tertentu.
+- Izin publikasi foto: foto berasal dari arsip referensi. Pastikan izin dari pasangan atau pemilik sebelum publikasi.
 - Jurnal: tiga artikel umum, belum berisi pengalaman spesifik perusahaan.
 - Alamat dan jam operasional: konfirmasi kantor operasional terbaru.
-
-## Cara menjalankan
-Buka index.html di browser. Untuk unggah, seluruh folder dapat dikirim ke hosting statis (misalnya GitHub Pages atau Netlify).
